@@ -1,0 +1,31 @@
+
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarsier Player</title>
+<link rel='icon' href='data:,'>
+<link rel="stylesheet" href="/vendor/plyr.css">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/vendor/hls.js"></script>
+<script defer src="/vendor/plyr.js"></script>
+<script type="module" src="/demo.mjs"></script>
+<main>
+  <header>
+    <h1>Tarsier Player</h1>
+    <button class="secondary" id="reset" type="button" hidden>重置试看</button>
+  </header>
+  <section id="player" aria-label="加密回放" data-phase="idle">
+    <video id="video" playsinline preload="none" controlslist="nodownload" disablepictureinpicture></video>
+    <div class="overlay" id="overlay">
+      <div>
+        <h2 id="prompt">加密回放示例</h2>
+        <p id="description">3 秒前贴片，随后播放 10 秒试看。</p>
+        <button id="action" type="button">开始播放</button>
+      </div>
+    </div>
+    <span class="ad-label" id="ad" hidden>广告</span>
+  </section>
+  <p class="status" id="status" role="status" aria-live="polite">等待播放</p>
+</main>
+</html>

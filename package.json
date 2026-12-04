@@ -1,0 +1,18 @@
+{
+  "name": "tarsier-player",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node demo/server.mjs",
+    "demo:media": "node scripts/demo-media.mjs",
+    "package:vod": "node scripts/package-vod.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "hls.js": "1.7.4",
+    "plyr": "3.8.5"
+  }
+}
